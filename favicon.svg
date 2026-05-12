@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="hex" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffa366"/>
+      <stop offset="55%" stop-color="#e8874a"/>
+      <stop offset="100%" stop-color="#ff6a36"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="40%" stop-color="#ff6a36" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff6a36" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" fill="#000"/>
+  <circle cx="32" cy="32" r="28" fill="url(#halo)"/>
+  <polygon points="22,8 42,8 52,32 42,56 22,56 12,32" fill="url(#hex)"/>
+</svg>
